@@ -1,0 +1,15 @@
+{
+  "project_name": "Professional Calculator",
+  "package_name": "com.example.calculator",
+  "language": "Kotlin",
+  "ui_framework": "Jetpack Compose",
+  "features": [
+    "Basic/Advanced Operations",
+    "History Log",
+    "Material 3 UI",
+    "Arabic RTL Support",
+    "Offline",
+    "Dark Mode Compatible"
+  ],
+  "compliance": "Flat-TOML-Compatible"
+}
